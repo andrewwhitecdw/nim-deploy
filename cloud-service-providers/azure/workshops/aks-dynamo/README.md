@@ -126,7 +126,7 @@ Please modify the HF_TOKEN value to include your HuggingFace token:
 
 <img src="images/image-14.png" height="200" border=1>
 
-Next we show configuration sections used by Azure Managed Prometheus to scapre Dynamo Prometheus metrics and propogate them to Azure Minitoring Workspace dashboards.  Port configurations must match container ports for each of the services.  For this basic walkthrough, leave these configurations as-is unless working on an advanced installation with custom container port configation
+Next we show configuration sections used by Azure Managed Prometheus to scrape Dynamo Prometheus metrics and propagate them to Azure Monitoring Workspace dashboards.  Port configurations must match container ports for each of the services.  For this basic walkthrough, leave these configurations as-is unless working on an advanced installation with custom container port configuration
 
 <img src="images/image-15.png" height="200" border=1>
 <img src="images/image-16.png" height="200" border=1>
