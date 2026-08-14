@@ -746,7 +746,7 @@ These collections are stored as vector embeddings in Milvus and are ready for se
 
 ![alt text](imgs/collections.png)
 
-## Task 7. Test AI-Q Research Features
+## Task 7: Test AI-Q Research Features
 ###  Generate Your First Research Report
 
 1. In the AI-Q interface, select **"Financial Dataset"** (`financial_collection`) from the collection dropdown
