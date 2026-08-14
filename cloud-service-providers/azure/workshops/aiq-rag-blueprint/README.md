@@ -669,7 +669,7 @@ kubectl -n aira get svc aiq-aira-frontend-lb
 
 Output should look like this:
 ```bash
-kubectl -n aira get svc rag-frontend-lb -w
+kubectl -n aira get svc aiq-aira-frontend-lb -w
 
 
 NAME              TYPE           CLUSTER-IP     EXTERNAL-IP    PORT(S)        AGE
