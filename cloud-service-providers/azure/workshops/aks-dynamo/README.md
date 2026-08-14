@@ -111,12 +111,12 @@ Mandatory: Update the HF_TOKEN environment variable with your actual HuggingFace
 
 Ports: Ensure the container ports in the YAML match your service configurations to allow Azure Managed Prometheus to scrape metrics correctly.
 
-Dynamo Planner is the component responsible for monitoring inference performance KPIs and performing nodepool pod scaling to implement effective Disaggregate serving.  To install Dynamo Planner, we must first customize the base deployment yaml to suit our environment.  The following steps offer a simplified digest of the following in-depth <a src="https://github.com/ai-dynamo/dynamo/tree/main/tests/planner">Planner Installation Instructions</a>
+Dynamo Planner is the component responsible for monitoring inference performance KPIs and performing nodepool pod scaling to implement effective Disaggregate serving.  To install Dynamo Planner, we must first customize the base deployment yaml to suit our environment.  The following steps offer a simplified digest of the following in-depth <a href="https://github.com/ai-dynamo/dynamo/tree/main/tests/planner">Planner Installation Instructions</a>
 
 
 Base deployment yaml example used in this walkthrough may be found in the following GitHub location: <a href="https://github.com/ai-dynamo/dynamo/blob/v0.8.0/examples/backends/vllm/deploy/disagg_planner.yaml">https://github.com/ai-dynamo/dynamo/blob/v0.8.0/examples/backends/vllm/deploy/disagg_planner.yaml</a>
 
-Download the disagg_planner.yaml to a local folder and modify it according to <a src="https://github.com/ai-dynamo/dynamo/tree/main/tests/planner">Planner Installation Instructions</a>.
+Download the disagg_planner.yaml to a local folder and modify it according to <a href="https://github.com/ai-dynamo/dynamo/tree/main/tests/planner">Planner Installation Instructions</a>.
 
 For simplicity, we are including a pre-modified version in this repository <a href="disagg_planner.yaml">./disagg_planner.yaml</a>
 
