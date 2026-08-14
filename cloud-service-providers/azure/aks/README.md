@@ -20,4 +20,4 @@ Please follow [Create AKS instruction](./setup/README.md) to create AKS.
 
 ## Deploy NIM
 
-Please follow [Deploy NIM instruction](../../../helm/README.md) to create AKS.
+Please follow [Deploy NIM instruction](../../../helm/README.md) to deploy NIM.
