@@ -231,7 +231,7 @@ and this prompt: **"Can you describe the scene in detail?"**
 
 this prompt for the system role:
 
-**"You are a warehouse monitoring system. A video will be shown that includes people with an ID overlaid on them. Be sure to idenitfy this value then answer the user's questions with the ID."**}
+**"You are a warehouse monitoring system. A video will be shown that includes people with an ID overlaid on them. Be sure to idenitfy this value then answer the user's questions with the ID."**
 
 and this prompt for the user role:
 
