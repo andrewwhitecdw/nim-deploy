@@ -97,7 +97,7 @@ kubectl version --client
 helm version
 
 # Check git installation
-git -v
+git --version
 
 # Check GPU quota in your region
 az vm list-usage --location <your-region> --query "[?localName=='Standard NCADSv5 Family vCPUs'].{Name:localName, Current:currentValue, Limit:limit}" -o table
