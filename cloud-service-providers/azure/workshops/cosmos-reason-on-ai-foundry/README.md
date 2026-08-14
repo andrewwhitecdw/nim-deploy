@@ -17,7 +17,7 @@ Learn more on the [NVIDIA Cosmos Reason Github Repository](https://github.com/nv
 By the end of this workshop, you will have hands-on experience with:
 
   1. Creating an Azure AI Foundry Hub and Project
-  2. Exploring the NVIDIA Collection of NIM microservices that are intergrated natively in Azure AI Foundry
+  2. Exploring the NVIDIA Collection of NIM microservices that are integrated natively in Azure AI Foundry
   3. Deploying the Cosmos Reason NIM on an Azure AI Foundry endpoint and how to use it
 
 
