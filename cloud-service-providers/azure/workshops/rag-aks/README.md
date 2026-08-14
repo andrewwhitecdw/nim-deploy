@@ -189,13 +189,13 @@ CURRENT   NAME     CLUSTER   AUTHINFO                                NAMESPACE
 * 3 or 4 vm nodes of standard_nc24ads_a100_v4 ( standard_nc24ads_a100_v4 has 1 gpu)
 
         
-      az aks nodepool add --resource-group $RESOURCE_GROUP --cluster-name $CLUSTER_NAME --name gpupool --node-count 3 --skip-gpu-driver-install --node-vm-size standard_nc24ads_a100_v4 --node-osdisk-size 2048 --max-pods 110
+      az aks nodepool add --resource-group $RESOURCE_GROUP --cluster-name $CLUSTER_NAME --name gpupool --node-count 3 --gpu-driver none --node-vm-size standard_nc24ads_a100_v4 --node-osdisk-size 2048 --max-pods 110
         
 
 * 1 vm node of standard_nc96ads_a100_v4 ( standard_nc96ads_a100_v4 has 4 gpus) 
 
         
-      az aks nodepool add --resource-group $RESOURCE_GROUP --cluster-name $CLUSTER_NAME --name gpupool --node-count 1 --skip-gpu-driver-install --node-vm-size standard_nc96ads_a100_v4 --node-osdisk-size 2048 --max-pods 110
+      az aks nodepool add --resource-group $RESOURCE_GROUP --cluster-name $CLUSTER_NAME --name gpupool --node-count 1 --gpu-driver none --node-vm-size standard_nc96ads_a100_v4 --node-osdisk-size 2048 --max-pods 110
         
 
 
