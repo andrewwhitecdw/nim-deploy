@@ -763,7 +763,7 @@ These collections are stored as vector embeddings in Milvus and are ready for se
    - Synthesize findings (Nemotron 49B)
    - Generate the final report (Nemotron 49B)
 
-### 6.2 Edit and Refine the Report
+### 7.2 Edit and Refine the Report
 
 1. Once the report is generated, click **"Edit"** on any section
 2. Modify the content, add your insights, or request AI rewrites
