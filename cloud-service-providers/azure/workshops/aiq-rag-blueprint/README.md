@@ -302,7 +302,7 @@ Finally, create a grafana folder and import the sample dashboard:
 ```bash
 az grafana folder create \
   --name ${GRAFANA_NAME} \
-  --title AIQ-RAG-Workshop\
+  --title AIQ-RAG-Workshop \
   --resource-group ${RESOURCE_GROUP}
 ```
 
