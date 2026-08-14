@@ -120,7 +120,7 @@ Wait until the model has been fully deployed on the Azure AI Foundry endpoint:
 
 **You will need to replace** these 2 values, :
 
-1. `<YOUR_URL>` with the value of the field "Target URI":
+1. `<YOUR_URI>` with the value of the field "Target URI":
 ![Copy_Target_URI.png](imgs/Copy_Target_URI.png)
 
 2. `<YOUR_PRIMARY_KEY>` with the value of the field "Primary Key"
