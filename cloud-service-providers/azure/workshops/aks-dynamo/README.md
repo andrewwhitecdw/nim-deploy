@@ -149,7 +149,7 @@ kubectl apply -f ./disagg_planner.yaml -n $CLOUD_NAMESPACE
 <img src="images/image-19.png" height="100" border=1>
 
 
-# Step 6: Configure Azure Manage Prometheus integration
+# Step 6: Configure Azure Managed Prometheus integration
 
 Azure Managed Prometheus is a useful service that allows for application metrics collection and visualization within Azure environment.  However, by default, Azure Managed Prometheus is rather concervative and only collects a set of default metrics available in AKS.  
 
