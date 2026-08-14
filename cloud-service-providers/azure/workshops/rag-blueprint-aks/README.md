@@ -24,7 +24,7 @@ This blueprint demonstrates how to set up a RAG solution that uses NVIDIA NIM an
 - Multi-session support
 - Telemetry and observability
 - Improve accuracy with optional reflection
-- Improve content safety with an optional programmable guardrails to
+- Improve content safety with optional programmable guardrails
 - Sample user interface
 - OpenAI-compatible APIs
 - Decomposable and customizable
