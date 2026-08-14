@@ -334,7 +334,7 @@ az aks create -g ${RESOURCE_GROUP} \
 ### 8. Get AKS cluster credentials
 
 ```bash
-az aks get-credentials --resource-group ${RESOURCE_GROUP} --name ${CLUSTER_NAME}
+az aks get-credentials --resource-group ${RESOURCE_GROUP} --name ${CLUSTER_NAME} --file "${KUBECONFIG}"
 ```
 
 ### 9. Create the GPU node pool
