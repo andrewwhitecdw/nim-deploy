@@ -189,7 +189,7 @@ A prompt flow is a DAG (directed acyclic graph) that is made up of nodes that ar
 - In order to run the `contoso-chat` with NIMs, we need to copy over some files from `nim-deploy` repository to the contoso-chat repository using following commands
 
 ```bash
-cp ~/nim-deploy/cloud-service-providers/azure/promptflow/contoso-chat-api-catlog/* ~/contoso-chat/contoso-chat/
+cp ~/nim-deploy/cloud-service-providers/azure/promptflow/contoso-chat-api-catalog/* ~/contoso-chat/contoso-chat/
 ```
 - The above copying files will replace the original `flow.dag.yml` with the one from `nim-deploy` which has the steps to use NIM LLMs.
 - Click on the `contoso-chat/flow.dag.yaml` file in the Visual Studio Code file explorer. 
