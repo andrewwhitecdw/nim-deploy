@@ -167,7 +167,8 @@ In this step we want to populate the required data for our application use case.
     ```bash
     $ cd ~  # navigate to home directory
     $ git clone https://github.com/NVIDIA/nim-deploy.git
-    cp nim-deploy/cloud-service-providers/azure/promptflow/data/create-nv-embedd-search.ipynb contoso-chat/data/create-nv-embedd-search.ipynb
+    mkdir -p contoso-chat/data/product_info
+    cp nim-deploy/cloud-service-providers/azure/promptflow/data/create-nv-embedd-search.ipynb contoso-chat/data/product_info/create-nv-embedd-search.ipynb
     $ cd contoso-chat
 
     ```
