@@ -201,7 +201,7 @@ helm install rag -n rag https://helm.ngc.nvidia.com/nvidia/blueprint/charts/nvid
   --set ingestor-server.envVars.NV_INGEST_CONCURRENT_BATCHES="8" \
   --set ingestor-server.envVars.ENABLE_MINIO_BULK_UPLOAD="True" \
   --set ingestor-server.envVars.NV_INGEST_DEFAULT_TIMEOUT_MS="5000" \
-  --set ingestor-server.nv-ingest.redis.image.repository="bitnamisecure/redis" \
+  --set ingestor-server.nv-ingest.redis.image.repository="bitnami/redis" \
   --set ingestor-server.nv-ingest.redis.image.tag="latest" \
   --set ingestor-server.nv-ingest.envVars.INGEST_DISABLE_DYNAMIC_SCALING="True" \
   --set ingestor-server.nv-ingest.envVars.MAX_INGEST_PROCESS_WORKERS="32" \
