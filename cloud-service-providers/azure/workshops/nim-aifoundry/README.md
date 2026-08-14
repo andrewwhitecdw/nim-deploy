@@ -159,7 +159,7 @@ Output should like this:
 ![Screenshot 2025-10-30 at 17.20.05.png](imgs/curl.png)
 
 
-> [!note] If you want to test the API with **reasoning OFF**, replace "/think" with "/no_think" in the request
+> [!NOTE] If you want to test the API with **reasoning OFF**, replace "/think" with "/no_think" in the request
 
 
 
