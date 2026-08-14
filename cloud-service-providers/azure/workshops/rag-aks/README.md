@@ -165,7 +165,7 @@ Create Azure Resource Group for this Lab
 
   3. Create AKS Cluster
 ```    
-az aks create -g  $RESOURCE_GROUP -n $CLUSTER_NAME --location $REGION --zones $ZONE --node-count $CPU_COUNT --enable-node-public-ip --ssh-key-value ~/.ssh/id_rsa.pub
+az aks create -g "$RESOURCE_GROUP" -n "$CLUSTER_NAME" --location "$REGION" --zones "$ZONE" --node-count "$CPU_COUNT" --enable-node-public-ip --ssh-key-value ~/.ssh/id_rsa.pub
 ```
 
 Get Credentials:
